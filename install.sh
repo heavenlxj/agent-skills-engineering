@@ -41,7 +41,7 @@ Try it: in your agent, say
   "use sql-migration-review to review migrations/0007_add_orders.sql"
 
 Next:
-  · Full index, 400+ skills, updated weekly
+  · Full index, updated weekly
       https://github.com/heavenlxj/awesome-agent-skills
   · Marketplace with real previews and live demos
       https://skillora.studio?utm_source=github&utm_medium=install   (launching soon)
