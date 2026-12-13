@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-12",
+  "skills": [
+    {
+      "slug": "api-contract-diff",
+      "title": "API Contract Diff",
+      "category": "engineering",
+      "agents": ["claude-code", "codex", "cursor"],
+      "output": "diff-report",
+      "license": "MIT",
+      "author": "heavenlxj",
+      "source": "https://github.com/heavenlxj/agent-skills-engineering/tree/main/skills/api-contract-diff",
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "sql-migration-review",
+      "title": "SQL Migration Review",
+      "category": "engineering",
+      "agents": ["claude-code", "codex", "cursor"],
+      "output": "review-report",
+      "license": "MIT",
+      "author": "heavenlxj",
+      "source": "https://github.com/heavenlxj/agent-skills-engineering/tree/main/skills/sql-migration-review",
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "flaky-test-triage",
+      "title": "Flaky Test Triage",
+      "category": "engineering",
+      "agents": ["claude-code", "codex", "cursor"],
+      "output": "triage-report",
+      "license": "MIT",
+      "author": "heavenlxj",
+      "source": "https://github.com/heavenlxj/agent-skills-engineering/tree/main/skills/flaky-test-triage",
+      "added": "2026-12-12"
+    }
+  ]
+}
