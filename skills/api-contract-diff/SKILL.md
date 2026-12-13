@@ -75,3 +75,7 @@ MAJOR — because breaking changes > 0
 - Do not reformat the specs or write files. This skill only reads and reports.
 - If the specs are in different versions of the OpenAPI standard (3.0 vs 3.1), note it at the top of the report; some diffs are artifacts of the standard change.
 - If either spec is > 2MB, diff only the paths the user names, and say so explicitly.
+
+---
+
+*More engineering skills: [agent-skills-engineering](https://github.com/heavenlxj/agent-skills-engineering) · browsable index: [awesome-agent-skills](https://github.com/heavenlxj/awesome-agent-skills)*

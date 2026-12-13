@@ -35,4 +35,14 @@ case "$TARGET" in
     ;;
 esac
 
-echo "用法示例：在你的 agent 里说「用 sql-migration-review 审这个 migration」"
+cat <<'EOF'
+
+Try it: in your agent, say
+  "use sql-migration-review to review migrations/0007_add_orders.sql"
+
+Next:
+  · Full index, 400+ skills, updated weekly
+      https://github.com/heavenlxj/awesome-agent-skills
+  · Marketplace with real previews and live demos
+      https://skillora.studio?utm_source=github&utm_medium=install   (launching soon)
+EOF

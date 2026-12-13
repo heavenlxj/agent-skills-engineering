@@ -75,3 +75,7 @@ Input: <N runs> · Failures: <count> · Clusters: <count>
 - Do not suggest `retry` as a fix for a REAL failure — that turns a bug into a slower bug.
 - Do not paste entire logs. Clusters + one representative excerpt per cluster.
 - If the log is truncated before the failure message, say so and ask for the full job log rather than inferring.
+
+---
+
+*More engineering skills: [agent-skills-engineering](https://github.com/heavenlxj/agent-skills-engineering) · browsable index: [awesome-agent-skills](https://github.com/heavenlxj/awesome-agent-skills)*

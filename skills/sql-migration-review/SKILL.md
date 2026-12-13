@@ -72,3 +72,7 @@ The failure mode this prevents: a migration that takes a lock on a big table and
 - Do not run the migration. Read-only review.
 - If table size is unknown, cap the verdict at `RUN WITH CAUTION` and say what data you need.
 - If the migration touches a table you cannot see (no schema given), ask for `\d <table>` instead of guessing column types.
+
+---
+
+*More engineering skills: [agent-skills-engineering](https://github.com/heavenlxj/agent-skills-engineering) · browsable index: [awesome-agent-skills](https://github.com/heavenlxj/awesome-agent-skills)*
