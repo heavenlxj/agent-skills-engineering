@@ -90,8 +90,9 @@ README tables are in sync — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## More skills
 
-Creative and output-focused skills (video, image, slides, web) live in the marketplace index:
-**awesome-agent-skills** · **skillora.studio**
+Creative and output-focused skills (video, image, slides, web) will be indexed in
+**[awesome-agent-skills](https://github.com/heavenlxj/awesome-agent-skills)**,
+with a browsable marketplace (previews, demos, one-click install) at **skillora.studio** — *launching soon*.
 
 ## License
 
